@@ -88,7 +88,7 @@ int main(){
     
     }
 
-   //Output of number of students, final grade , lowest and highest , letter grade, passed and failedd
+   //Output of number of students, final grade , lowest and highest , passed and failedd
    printf("The number of students:%d\n",students);
    printf("The lowest grade : %.2f\n",lowest);
    printf("The highest grade: %.2f\n",highest);
